@@ -13,7 +13,7 @@ library(rmdformats)
 In alphabetical order: 
 
 - [Amos Jeng](https://amosjeng.com/) 
-- [Jenna Thorstenson](https://www.orditus.com/about-us-2/)
+- [Jenna Thorstenson](https://www.orditus.com/about-us/)
 - [Laura Bandi](https://laurambandi.com/)
 - [Tiffany Reyes Denis](https://www.linkedin.com/in/reyesdenis/)
 - [V.N. Vimal Rao](https://raovnv.github.io/research.html)
@@ -55,6 +55,12 @@ Rao, V. N. V., Jeng, A., Drew, J., Kala, B., & Gongati, S. (2026). Students’ S
 
 # Presentations
 
+Shankar, P.‡, Thorstenson, J., & Rao, V.N.V. (2026, December). *Finding Value in RTutor:AI: Student-Centered Design of AI Tools in Statistics Classrooms* [Oral Presentation]. 2026 Teaching to Enhance Research Methods & Statistics in Psychology (PsychTERMS) Conference, online.
+
+Shankar, P.‡, & Rao, V.N.V. (2026, June). *Finding Value in RTutor:AI: Student-Centered Design of AI Tools in Statistics Classrooms* [Oral Presentation]. Central Illinois Regional Conference on Teaching Statistics, Urbana, Illinois, USA.
+
+Reyes-Denis, T.‡, & Rao, V.N.V. (2026, June). *Comparing students’ statistical thinking with and without AI* [Poster Presentation]. Electronic Conference on Teaching Statistics (eCOTS), online.  
+
 Kala, B., Drew, J.M., & Rao, V.N.V. (2025, July). *Rtutor.AI Labs: Incorporating AI into Introductory Statistics* [Poster Presentation]. United States Conference on Teaching Statistics (USCOTS), Ames, Iowa, USA.
 
 Gongati, S., Jeng, A., Drew, J.M., Kala, B., & Rao, V.N.V. (2025, July). [*Students’ statistical thinking when using generative AI*](https://github.com/RaoVNV/HarnessingAI/blob/main/URS%202025%20Gongati%20et%20al.pdf) [Poster Presentation]. United States Conference on Teaching Statistics (USCOTS), Ames, Iowa, USA.
@@ -66,7 +72,7 @@ Kala, B., Drew, J., Gongati, S., & Rao, V.N.V. (2024, May). *Computational Think
 
 # Manuscripts in Preparation
 
-Rao, V.N.V., Ge, X., & Shankar, P. (under review). *Rtutor: Marrying R to ChatGPT to support the development of students' statistical thinking*. 
+Rao, V.N.V., Ge, X., Shankar, P., & Driver, R. (under review). *Marrying R to LLMs to Support Statistics Education: A Case Study of RTutor.ai in Introductory Statistics*. 
 
 Rao, V.N.V., Bandi, L., & Kala, B. (in preparation). *Using AI tools to do statistics can broaden participation in STEM*. 
 
